@@ -20,7 +20,6 @@ Ce dépôt rassemble les supports théoriques, méthodologiques et pratiques sur
 │   ├── Culhane_etal_2003_Coinertia_Microarrays.pdf
 │   ├── Dray_etal_2003_Coinertia.pdf
 │   └── PBIL_tdr62_TD_Coinertie_R.pdf
-├── scripts/                    # Scripts R pour les analyses et exemples
 ├── .gitignore                  # Fichiers et dossiers ignorés par Git
 └── README.md                   # Présentation générale du projet
 ```
@@ -50,7 +49,7 @@ install.packages(c("ade4", "adegraphics", "knitr"))
 ```
 
 ### Visualiser la présentation
-- Ouvrez directement [presentation/Presentation.html](file:///Users/hin.benjamin/AMD_projet/presentation/Presentation.html) dans n'importe quel navigateur web.
+- Ouvrez directement [presentation/Presentation.html](presentation/Presentation.html) dans n'importe quel navigateur web.
 - Pour recompiler le diaporama avec [Quarto](https://quarto.org/) :
   ```bash
   quarto render presentation/Presentation.qmd
